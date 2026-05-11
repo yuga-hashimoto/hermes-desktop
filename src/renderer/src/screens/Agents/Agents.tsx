@@ -136,7 +136,7 @@ function Agents({
               setNewName(v);
               setError("");
             }}
-            onKeyDown={(e) => e.key === "Enter" && handleCreate()}
+            onKeyDown={(e) => e.key === "Enter" && !e.nativeEvent.isComposing && handleCreate()}
             autoFocus
           />
           <label className="agents-create-clone">

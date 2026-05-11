@@ -76,7 +76,7 @@ function Welcome({
             value={remoteUrl}
             onChange={(e) => setRemoteUrl(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter") handleConnectRemote();
+              if (e.key === "Enter" && !e.nativeEvent.isComposing) handleConnectRemote();
             }}
             autoFocus
           />
@@ -94,7 +94,7 @@ function Welcome({
             value={remoteApiKey}
             onChange={(e) => setRemoteApiKey(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter") handleConnectRemote();
+              if (e.key === "Enter" && !e.nativeEvent.isComposing) handleConnectRemote();
             }}
           />
 

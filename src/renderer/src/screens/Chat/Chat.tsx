@@ -559,6 +559,8 @@ function Chat({
   }
 
   function handleKeyDown(e: React.KeyboardEvent): void {
+    if (e.nativeEvent.isComposing) return;
+
     // Slash menu keyboard navigation
     if (slashMenuOpen && filteredSlashCommands.length > 0) {
       if (e.key === "ArrowDown") {
@@ -1158,7 +1160,7 @@ function Chat({
                     value={customModelInput}
                     onChange={(e) => setCustomModelInput(e.target.value)}
                     onKeyDown={(e) => {
-                      if (e.key === "Enter") handleCustomModelSubmit();
+                      if (e.key === "Enter" && !e.nativeEvent.isComposing) handleCustomModelSubmit();
                     }}
                     placeholder={t("chat.typeModelName")}
                   />

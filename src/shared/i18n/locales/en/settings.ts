@@ -15,6 +15,7 @@ export default {
     label: "Language",
     english: "English",
     spanish: "Español",
+    japanese: "日本語",
     chinese: "中文",
     portuguese: "Portuguese",
     hint: "Choose the interface language",

@@ -46,6 +46,26 @@ import soulEs from "./locales/es/soul";
 import memoryEs from "./locales/es/memory";
 import installEs from "./locales/es/install";
 import constantsEs from "./locales/es/constants";
+import commonJa from "./locales/ja/common";
+import navigationJa from "./locales/ja/navigation";
+import welcomeJa from "./locales/ja/welcome";
+import setupJa from "./locales/ja/setup";
+import chatJa from "./locales/ja/chat";
+import settingsJa from "./locales/ja/settings";
+import toolsJa from "./locales/ja/tools";
+import sessionsJa from "./locales/ja/sessions";
+import modelsJa from "./locales/ja/models";
+import providersJa from "./locales/ja/providers";
+import officeJa from "./locales/ja/office";
+import errorsJa from "./locales/ja/errors";
+import schedulesJa from "./locales/ja/schedules";
+import skillsJa from "./locales/ja/skills";
+import gatewayJa from "./locales/ja/gateway";
+import agentsJa from "./locales/ja/agents";
+import soulJa from "./locales/ja/soul";
+import memoryJa from "./locales/ja/memory";
+import installJa from "./locales/ja/install";
+import constantsJa from "./locales/ja/constants";
 import commonZh from "./locales/zh-CN/common";
 import navigationZh from "./locales/zh-CN/navigation";
 import welcomeZh from "./locales/zh-CN/welcome";
@@ -134,6 +154,30 @@ export const resources = {
       memory: memoryEs,
       install: installEs,
       constants: constantsEs,
+    },
+  },
+  ja: {
+    translation: {
+      common: commonJa,
+      navigation: navigationJa,
+      welcome: welcomeJa,
+      setup: setupJa,
+      chat: chatJa,
+      settings: settingsJa,
+      tools: toolsJa,
+      sessions: sessionsJa,
+      models: modelsJa,
+      providers: providersJa,
+      office: officeJa,
+      errors: errorsJa,
+      schedules: schedulesJa,
+      skills: skillsJa,
+      gateway: gatewayJa,
+      agents: agentsJa,
+      soul: soulJa,
+      memory: memoryJa,
+      install: installJa,
+      constants: constantsJa,
     },
   },
   "zh-CN": {

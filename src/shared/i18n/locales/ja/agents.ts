@@ -1,0 +1,23 @@
+export default {
+  title: "プロファイル",
+  subtitle:
+    "各プロファイルは独立したHermesワークスペースで、独自の設定・メモリ・スキルを持ちます",
+  newAgent: "新規エージェント",
+  namePlaceholder: "エージェント名（例: coder）",
+  cloneConfig: "デフォルトから設定とAPIキーをコピー",
+  createFailed: "プロファイルの作成に失敗しました",
+  creating: "作成中...",
+  create: "作成",
+  active: "アクティブ",
+  noModel: "モデル未設定",
+  skillsCount: "{{count}} スキル",
+  gatewayRunning: "ゲートウェイ稼働中",
+  gatewayOff: "ゲートウェイ停止中",
+  chat: "チャット",
+  deleteConfirm: "削除しますか？",
+  yes: "はい",
+  no: "いいえ",
+  deleteTitle: "エージェントを削除",
+  auto: "自動",
+  local: "ローカル",
+} as const;

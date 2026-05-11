@@ -210,7 +210,7 @@ function Setup({ onComplete }: { onComplete: () => void }): React.JSX.Element {
                   setApiKey(e.target.value);
                   setError("");
                 }}
-                onKeyDown={(e) => e.key === "Enter" && handleContinue()}
+                onKeyDown={(e) => e.key === "Enter" && !e.nativeEvent.isComposing && handleContinue()}
                 autoFocus
               />
               <button

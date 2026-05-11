@@ -1,0 +1,22 @@
+export default {
+  title: "Hermesへようこそ",
+  subtitle:
+    "あなたのマシンでローカルに動作する、自己改善型AIアシスタント。プライベートで、パワフルで、常に学習し続けます。",
+  installIssueTitle: "インストールの問題",
+  getStarted: "はじめる",
+  retryInstall: "インストールを再試行",
+  terminalInstallHint: "ターミナルからインストールして、こちらに戻ってきてください：",
+  recheck: "インストール済み — もう一度確認",
+  installSizeHint: "必要なコンポーネントをインストールします（約2 GB）",
+  copyInstallCommand: "インストールコマンドをコピー",
+  dividerOr: "または",
+  connectRemote: "リモートHermesに接続",
+  connectRemoteTitle: "リモートHermesに接続",
+  connectRemoteSubtitle: "稼働中のHermes APIサーバーのURLを入力してください。",
+  remoteServerUrl: "サーバーURL",
+  remoteApiKey: "APIキー（任意）",
+  remoteApiKeyPlaceholder: "Bearerトークン（API_SERVER_KEY）",
+  testingConnection: "テスト中",
+  connect: "接続",
+  remoteHint: "認証不要の場合はキーを空欄にしてください（例: SSHトンネル経由のlocalhost）。",
+} as const;
